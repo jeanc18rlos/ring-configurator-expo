@@ -1,0 +1,52 @@
+# Expo / React Native
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+tmp/
+
+# Native build artefacts
+ios/Pods/
+ios/build/
+android/.gradle/
+android/build/
+android/app/build/
+android/app/release/
+
+# EAS local builds
+*.app
+*.ipa
+*.apk
+*.aab
+
+# Env
+.env
+.env.*.local
+
+# Caches
+.metro-health-check*
+.tsbuildinfo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# Logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Misc
+*.tsbuildinfo
+.eslintcache
+
+# Python bytecode
+__pycache__/
+*.pyc

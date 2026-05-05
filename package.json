@@ -1,0 +1,65 @@
+{
+  "name": "ring-configurator-expo",
+  "version": "0.1.0",
+  "description": "Lumi\u00e8re \u2014 a production-grade 3D ring configurator built with Expo, @react-three/fiber/native and Reanimated.",
+  "license": "MIT",
+  "author": "Jean Rojas",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeanc18rlos/ring-configurator-expo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jeanc18rlos/ring-configurator-expo/issues"
+  },
+  "homepage": "https://jeanrojas.com/blog/3d-ring-configurator-in-expo",
+  "main": "index.ts",
+  "private": true,
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~6.1.2",
+    "lumiere-gem": "^0.1.0",
+    "@react-three/fiber": "^9.6.0",
+    "@react-three/postprocessing": "^3.0.4",
+    "expo": "~54.0.0",
+    "expo-asset": "~12.0.13",
+    "expo-blur": "~15.0.8",
+    "expo-file-system": "~19.0.22",
+    "expo-gl": "~16.0.10",
+    "expo-image-manipulator": "~14.0.8",
+    "expo-linear-gradient": "~15.0.8",
+    "expo-splash-screen": "~31.0.13",
+    "expo-status-bar": "~3.0.9",
+    "expo-updates": "~29.0.17",
+    "postprocessing": "^6.39.1",
+    "react": "^19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "^0.81.5",
+    "react-native-gesture-handler": "~2.28.0",
+    "react-native-reanimated": "~4.1.1",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-svg": "15.12.1",
+    "react-native-view-shot": "4.0.3",
+    "react-native-web": "^0.21.0",
+    "react-native-worklets": "0.5.1",
+    "three": "^0.171.0",
+    "three-stdlib": "^2.36.0",
+    "zustand": "^5.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.0",
+    "@gltf-transform/core": "^4.4.2",
+    "@gltf-transform/extensions": "^4.4.2",
+    "@gltf-transform/functions": "^4.4.2",
+    "@types/react": "~19.1.10",
+    "@types/three": "^0.171.0",
+    "babel-preset-expo": "~54.0.10",
+    "playwright": "^1.60.0",
+    "typescript": "~5.9.2"
+  }
+}
