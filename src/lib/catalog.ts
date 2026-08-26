@@ -40,9 +40,9 @@ const RING_COPY: Record<
   },
   1: { // Bespoke — configure your own from a library of heads + shanks
     badge: "BESPOKE",
-    description: "Compose your own piece: pick a head from five settings (bezel and halo families, in round or oval), a shank from five profiles (curve, split, cathedral — plain or pavé), then choose the stone material and metal. Each combination resolves through the LUMIÈRE shader pipeline in real time.",
-    tags: ["Configurable", "5 Heads · 5 Shanks", "Your Composition"],
-    metadata: "5 heads × 5 shanks · live render",
+    description: "Compose your own piece: pick a head from four basket settings (tiffany or cathedral, in round or oval), a shank from five profiles (curve, split or cathedral — plain or pavé), then choose the stone material and metal. Each combination resolves through the LUMIÈRE shader pipeline in real time.",
+    tags: ["Configurable", "4 Heads · 5 Shanks", "Your Composition"],
+    metadata: "4 heads × 5 shanks · live render",
   },
 };
 
